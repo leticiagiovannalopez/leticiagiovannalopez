@@ -113,12 +113,6 @@ API REST em Java/Spring Boot para análise de risco financeiro.
 
 ---
 
-## GitHub Stats
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com/?user=leticiagiovannalopez&theme=transparent&hide_border=true&ring=E7A6C4&fire=E9CF9D&currStreakLabel=A99BF0&sideNums=E9CF9D&currStreakNum=E7A6C4&sideLabels=CBC3DA&dates=A69EB7&stroke=A99BF0" alt="GitHub Streak" />
-</div>
-
 ## Vamos conectar!
 
 <div align="center">
