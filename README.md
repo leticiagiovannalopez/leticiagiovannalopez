@@ -1,13 +1,20 @@
-# Olá, eu sou a Letícia Lopez!
-
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=28&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=600&lines=Engenheira+de+Software+Jr;Backend+com+Java+%26+Spring;Arquitetura+Orientada+a+Eventos;AWS+%26+Cloud" alt="Typing SVG" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:e9cf9d,50:e7a6c4,100:a99bf0&text=Let%C3%ADcia%20Giovanna&fontColor=0d0b14&fontSize=46&fontAlignY=34&desc=mas%20pode%20me%20chamar%20de%20Yoyo%20%3A%29&descSize=18&descAlignY=56" width="100%" alt="Letícia Giovanna" />
 </div>
 
-## 💜 Sobre mim
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=26&duration=3000&pause=1000&color=E7A6C4&center=true&vCenter=true&width=600&lines=Engenharia+de+Software+Jr;Backend+com+Java+%26+Spring;Arquitetura+Orientada+a+Eventos;AWS+%26+Cloud" alt="Typing SVG" />
+</div>
+
+<div align="center">
+
+[![Portfólio](https://img.shields.io/badge/Ver_meu_portf%C3%B3lio-e7a6c4?style=for-the-badge&logo=googlechrome&logoColor=0d0b14&labelColor=e9cf9d)](https://leticialopez.vercel.app)
+
+</div>
+
+## Sobre mim
 
 Sou **Engenheira de Software Júnior** no **Itaú**, atuando no desenvolvimento backend com **Java e Spring Boot** em arquitetura orientada a eventos na **AWS**, seguindo DDD, SOLID e Clean Architecture.
-
 
 ```python
 class LeticiaLopez:
@@ -19,7 +26,7 @@ class LeticiaLopez:
         self.focus = ["Backend Development", "Event-Driven Architecture", "Cloud Computing"]
         self.interests = ["Software Architecture", "Generative AI", "Data Engineering"]
         self.goal = "Construir soluções escaláveis com impacto real"
-    
+
     def say_hi(self):
         print("Vamos construir algo incrível juntos!")
 
@@ -29,118 +36,97 @@ me.say_hi()
 
 ## Certificações
 
-![AWS Certified AI Practitioner](https://img.shields.io/badge/AWS_Certified-AI_Practitioner-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white)
+![AWS Certified AI Practitioner](https://img.shields.io/badge/AWS_Certified-AI_Practitioner-e9cf9d?style=for-the-badge&logo=amazonwebservices&logoColor=0d0b14&labelColor=e7a6c4)
 
-## Stack Tecnológica
+## Stack
 
-### Backend & Development
+**Backend**<br>
+<img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/java/java-original.svg" height="40" alt="Java" title="Java" />&nbsp;
+<img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/spring/spring-original.svg" height="40" alt="Spring Boot" title="Spring Boot" />&nbsp;
+<img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/python/python-original.svg" height="40" alt="Python" title="Python" />&nbsp;
+<img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/fastapi/fastapi-original.svg" height="40" alt="FastAPI" title="FastAPI" />&nbsp;
+<img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/nodejs/nodejs-original.svg" height="40" alt="Node.js" title="Node.js" />&nbsp;
+<img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/php/php-original.svg" height="40" alt="PHP" title="PHP" />&nbsp;
+<img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/laravel/laravel-original.svg" height="40" alt="Laravel" title="Laravel" />
 
-![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+**Mensageria, cloud e infra**<br>
+<img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" height="40" alt="AWS" title="AWS" />&nbsp;
+<img src="https://cdn.simpleicons.org/apachekafka/a69eb7" height="40" alt="Apache Kafka" title="Apache Kafka" />&nbsp;
+<img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/kubernetes/kubernetes-original.svg" height="40" alt="Kubernetes" title="Kubernetes" />&nbsp;
+<img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/terraform/terraform-original.svg" height="40" alt="Terraform" title="Terraform" />&nbsp;
+<img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/docker/docker-original.svg" height="40" alt="Docker" title="Docker" />
 
-### Mensageria, Cloud & Infra
+**Bancos de dados**<br>
+<img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/postgresql/postgresql-original.svg" height="40" alt="PostgreSQL" title="PostgreSQL" />&nbsp;
+<img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/dynamodb/dynamodb-original.svg" height="40" alt="DynamoDB" title="DynamoDB" />&nbsp;
+<img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/mongodb/mongodb-original.svg" height="40" alt="MongoDB" title="MongoDB" />
 
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apache-kafka&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+**Observabilidade**<br>
+<img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/grafana/grafana-original.svg" height="40" alt="Grafana" title="Grafana" />&nbsp;
+<img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/prometheus/prometheus-original.svg" height="40" alt="Prometheus" title="Prometheus" />&nbsp;
+<img src="https://cdn.simpleicons.org/splunk/e7a6c4" height="40" alt="Splunk" title="Splunk" />
 
-### Database
+**Frontend**<br>
+<img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/react/react-original.svg" height="40" alt="React" title="React" />&nbsp;
+<img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/javascript/javascript-original.svg" height="40" alt="JavaScript" title="JavaScript" />&nbsp;
+<img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/vuejs/vuejs-original.svg" height="40" alt="Vue.js" title="Vue.js" />&nbsp;
+<img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/vuetify/vuetify-original.svg" height="40" alt="Vuetify" title="Vuetify" />&nbsp;
+<img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/html5/html5-original.svg" height="40" alt="HTML5" title="HTML5" />&nbsp;
+<img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/css3/css3-original.svg" height="40" alt="CSS3" title="CSS3" />
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![DynamoDB](https://img.shields.io/badge/DynamoDB-4053D6?style=for-the-badge&logo=amazon-dynamodb&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+**Dados e ML**<br>
+<img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/pandas/pandas-original.svg" height="40" alt="Pandas" title="Pandas" />&nbsp;
+<img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/scikitlearn/scikitlearn-original.svg" height="40" alt="Scikit-learn" title="Scikit-learn" />&nbsp;
+<img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/jupyter/jupyter-original.svg" height="40" alt="Jupyter" title="Jupyter" />
 
-### Observabilidade
-
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
-![Splunk](https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white)
-
-### Frontend
-
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vue.js&logoColor=white)
-![Vuetify](https://img.shields.io/badge/Vuetify-1867C0?style=for-the-badge&logo=vuetify&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-### Dados & ML
-
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Scikit--Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-
-### Tools
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Insomnia](https://img.shields.io/badge/Insomnia-4000BF?style=for-the-badge&logo=insomnia&logoColor=white)
+**Ferramentas**<br>
+<img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/git/git-original.svg" height="40" alt="Git" title="Git" />&nbsp;
+<img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/postman/postman-original.svg" height="40" alt="Postman" title="Postman" />&nbsp;
+<img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/insomnia/insomnia-original.svg" height="40" alt="Insomnia" title="Insomnia" />
 
 ---
 
-## Projetos em Destaque
-
----
+## Projetos em destaque
 
 ### [Monitoramento de Risco Operacional](https://github.com/leticiagiovannalopez/monitoramento-risco-operacional)
 
-Sistema de machine learning para previsão e monitoramento de riscos operacionais em instituições financeiras. Projeto pessoal desenvolvido para aprender ML aplicado.
+Sistema completo para prever e monitorar riscos operacionais em instituições financeiras, com dashboard, API, modelo de machine learning e um assistente com IA que responde perguntas sobre os dados.
 
-**Tech Stack:** Python · FastAPI · Random Forest · PostgreSQL · Pandas · Jupyter
+**Tech stack:** React · FastAPI · Python · PostgreSQL · Random Forest · Chatbot com IA · Deploy na Vercel
 
 **Destaques:**
-- Análise preditiva com algoritmos de ML
-- Processamento e análise de dados complexos
+- Dashboard com filtros, indicadores e gráficos
+- Modelo de machine learning para prever riscos
 - API REST com FastAPI
-
----
+- Assistente com IA integrado ao sistema
 
 ### [Risk Analysis API](https://github.com/leticiagiovannalopez/risk.analysis.api)
 
 API REST em Java/Spring Boot para análise de risco financeiro.
 
-**Tech Stack:** Java · Spring Boot · PostgreSQL · JPA/Hibernate
+**Tech stack:** Java · Spring Boot · PostgreSQL · JPA/Hibernate
 
 **Destaques:**
 - Arquitetura REST completa
 - Modelagem de dados para análise de risco
 - Boas práticas de desenvolvimento backend
 
+---
+
 ## GitHub Stats
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com/?user=leticiagiovannalopez&theme=radical&hide_border=true" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=leticiagiovannalopez&theme=transparent&hide_border=true&ring=E7A6C4&fire=E9CF9D&currStreakLabel=A99BF0&sideNums=E9CF9D&currStreakNum=E7A6C4&sideLabels=CBC3DA&dates=A69EB7&stroke=A99BF0" alt="GitHub Streak" />
 </div>
-
----
 
 ## Vamos conectar!
 
 <div align="center">
-  
-[![Portfolio](https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=google-chrome&logoColor=white)](https://leticiagiovannalopez.github.io/portfolio)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/leticiagiovannalopez/)
-[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:leticiagiovannalopez@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/leticiagiovannalopez)
+
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-e7a6c4?style=for-the-badge&logo=googlechrome&logoColor=0d0b14)](https://leticialopez.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-a99bf0?style=for-the-badge&logo=linkedin&logoColor=0d0b14)](https://www.linkedin.com/in/leticiagiovannalopez/)
+[![Gmail](https://img.shields.io/badge/Gmail-e9cf9d?style=for-the-badge&logo=gmail&logoColor=0d0b14)](mailto:leticiagiovannalopez@gmail.com)
 
 </div>
 
----
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=leticiagiovannalopez&color=8B5CF6&style=for-the-badge&label=Visualizações" alt="Profile views" />
-</div>
-
-<div align="center">
-  
-### 💜 *Desenvolvido com código, café e propósito*
-
-</div>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:e9cf9d,50:e7a6c4,100:a99bf0" width="100%" alt="" />
