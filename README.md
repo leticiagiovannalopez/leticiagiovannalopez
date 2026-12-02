@@ -12,26 +12,15 @@
 
 </div>
 
-## Sobre mim
+<p align="center"><b>Backend · Java · IA aplicada</b><br>Engenheira de Software Jr no Itaú Unibanco · Engenharia de Software na Cruzeiro do Sul</p>
 
-Sou **Engenheira de Software Júnior** no **Itaú**, atuando no desenvolvimento backend com **Java e Spring Boot** em arquitetura orientada a eventos na **AWS**, seguindo DDD, SOLID e Clean Architecture.
-
-```python
-class LeticiaLopez:
-    def __init__(self):
-        self.role = "Engenheira de Software Júnior"
-        self.company = "Itaú"
-        self.education = "Engenharia de Software - Cruzeiro do Sul"
-        self.stack = ["Java", "Spring Boot", "Kafka", "AWS", "Python", "Node.js", "PostgreSQL"]
-        self.focus = ["Backend Development", "Event-Driven Architecture", "Cloud Computing"]
-        self.interests = ["Software Architecture", "Generative AI", "Data Engineering"]
-        self.goal = "Construir soluções escaláveis com impacto real"
-
-    def say_hi(self):
-        print("Vamos construir algo incrível juntos!")
-
-me = LeticiaLopez()
-me.say_hi()
+```java
+public class Yoyo {
+    String cargo = "Engenheira de Software Jr · Itaú";
+    String[] stack = {"Java", "Spring Boot", "Kafka", "AWS"};
+    String foco = "Backend e IA aplicada";
+    String agora = "Aprendendo, construindo e compartilhando";
+}
 ```
 
 ## Certificações
